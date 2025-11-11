@@ -10,7 +10,8 @@ Spring Boot 3.5.5
 Конфигурация Swagger
 Запуск unit-тестов через Maven: mvn test
 Используемые фреймворки (JUnit, Mockito)
-Авторы: Роман Митин ([Mitrom79](https://github.com/Mitrom79))
+Авторы: 
+Роман Митин ([Mitrom79](https://github.com/Mitrom79))
 Бодунов Артемий([JewRay](https://github.com/JewRay))
 
  
