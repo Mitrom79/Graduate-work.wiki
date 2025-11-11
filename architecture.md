@@ -1,3 +1,4 @@
 
-<img width="11631" height="8563" alt="дифграмма" src="https://github.com/user-attachments/assets/1d7fcebd-b563-4ac8-9d81-f39633683274" />
+![дифграмма1](https://github.com/user-attachments/assets/f242f3f2-2d00-40ea-9593-40b1b9edee11)
+
 
