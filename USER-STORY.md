@@ -1,2 +1,2 @@
-![alt](url)
-<img width="8770" height="1762" alt="User story" src="https://github.com/user-attachments/assets/ab29bbca-a272-4d43-ad55-88e60345d03d" />
+
+![User story](https://github.com/user-attachments/assets/b8a2e72e-5422-4dad-8b37-43b41d3ec725)
